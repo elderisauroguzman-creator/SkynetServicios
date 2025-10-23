@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "SkynetServicios\\AuthService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BusinessService\\BusinessService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
